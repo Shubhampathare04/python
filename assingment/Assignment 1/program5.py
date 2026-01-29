@@ -1,0 +1,2 @@
+x="Shubham"
+print(x)
